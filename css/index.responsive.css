@@ -1,0 +1,111 @@
+/* 350 */
+@media (max-width: 1300px) {
+  header nav .container .navbar-brand img {
+    width: 60%;
+  }
+  header nav.navbar .navbar-nav {
+    background-color: black;
+    text-align: center;
+    border-radius: 5px;
+    column-gap: 0;
+    row-gap: 10px;
+    padding: 15px 10px;
+  }
+
+  header nav.navbar .navbar-toggler {
+    border-color: var(--bs-success);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 50px;
+    height: 40px;
+    padding: 5px;
+  }
+  header nav.navbar .navbar-toggler:focus {
+    box-shadow: none;
+  }
+
+  header nav.navbar .navbar-toggler span {
+    display: block;
+    background-color: var(--bs-success);
+    width: 70%;
+    height: 3px;
+  }
+
+  header .carousel-inner .carousel-item .carousel-caption p {
+    width: 100%;
+  }
+  #About .part2 .box .specialCard {
+    max-width: 280px;
+    margin: auto;
+  }
+  #Services .content img {
+    display: block;
+    max-width: 280px;
+    margin-inline: auto;
+  }
+  #Menu ul.nav {
+    width: max-content;
+  }
+  #Menu .tab-pane .item {
+    max-width: 280px;
+    margin: auto;
+  }
+  .modal .modal-content {
+    width: 280px;
+  }
+  #Book .part1 .item img{
+   
+    display: none;
+}
+}
+/* 450 */
+@media (min-width: 371px) and (max-width: 1300px) {
+  header nav .container .navbar-brand img {
+    width: 80%;
+  }
+  #Services .content img {
+    display: block;
+    max-width: 350px;
+    margin-inline: auto;
+  }
+  .modal .modal-content {
+    width: 400px;
+  }
+}
+/* 650 */
+@media (min-width: 577px) and (max-width: 1300px) {
+  .modal .modal-content {
+    width: 450px;
+  }
+}
+/* 850 */
+@media (min-width: 769px) and (max-width: 1300px) {
+  .modal .modal-content {
+    width: 600px;
+  }
+   #Book .part1 .item img{
+   
+    display: block;
+}
+}
+/* 1050 */
+@media (min-width: 992px) and (max-width: 1300px) {
+  header nav.navbar .navbar-toggler {
+    display: none;
+  }
+  header nav.navbar .navbar-nav {
+    background-color: transparent;
+  }
+  .modal .modal-content {
+    width: 650px;
+  }
+}
+
+/* 1250 */
+@media (min-width: 1181px) and (max-width: 1300px) {
+  .modal .modal-content {
+    width: 700px;
+  }
+}
